@@ -1,0 +1,4 @@
+model_key,max_rounds,runs,constraint_pass,valid_rate,rounds_used,tokens,cost_usd
+llama70b,1,10,0.7426,0.2,1.0,4981.9,0.0007
+llama70b,2,10,0.7712,0.2,1.4,4980.0,0.0007
+llama70b,3,10,0.7141,0.1,1.8,5861.1,0.0009

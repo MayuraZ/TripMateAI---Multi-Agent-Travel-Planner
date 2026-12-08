@@ -1,3 +1,9 @@
+"""
+app.py
+======
+FastAPI web server for TripMate (unchanged except that the API response now
+also returns weather_results and tokens). Start it with:  python app.py
+"""
 from pathlib import Path
 import traceback
 import uvicorn
@@ -73,8 +79,10 @@ async def travel_planner(request_data: TravelRequest):
                 "answer": result["answer"],
                 "flight_results": result["flight_results"],
                 "hotel_results": result["hotel_results"],
+                "weather_results": result["weather_results"],   # new: weather agent output
                 "itinerary": result["itinerary"],
-                "llm_calls": result["llm_calls"],
+                "llm_calls": result["llm_calls"],                 # now the REAL number of LLM calls
+                "tokens": result["tokens"],                       # new: total tokens used by this request
             }
         )
 

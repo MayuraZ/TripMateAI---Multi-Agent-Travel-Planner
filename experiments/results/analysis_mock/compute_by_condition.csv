@@ -1,0 +1,7 @@
+model_key,condition,runs,tokens,llm_calls,cost_usd,latency_s,budget_hit,valid_rate
+llama70b,hub,30,2762.9,7.0,0.0004,0.1,0.0,0.5
+llama70b,pipeline,30,2562.8333,5.0,0.0004,0.1,0.0,0.4667
+llama70b,single,30,2215.8333,2.0333,0.0003,0.0,0.0333,0.5333
+llama8b,hub,15,2747.7333,7.0,0.0001,0.1,0.0,0.3333
+llama8b,pipeline,15,2554.2,5.0,0.0001,0.1,0.0,0.3333
+llama8b,single,15,2186.8667,2.0,0.0001,0.0,0.0,0.4667

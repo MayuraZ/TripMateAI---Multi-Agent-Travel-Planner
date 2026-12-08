@@ -1,0 +1,5 @@
+model_key,verification,runs,error_reached_final,verify_steps,checks_failed,valid_rate,tokens
+llama70b,off,30,0.967,0.0,0.0,0.533,2624.3
+llama70b,on,30,0.0,4.0,1.1,0.433,2554.433
+llama8b,off,15,0.867,0.0,0.0,0.467,2640.667
+llama8b,on,15,0.0,4.0,1.067,0.467,2551.867
